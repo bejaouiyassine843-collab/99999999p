@@ -1,0 +1,6 @@
+{
+  "name": "مساعد صوتي ذكي",
+  "description": "مساعد صوتي ذكي متطور يعتمد على تقنيات الذكاء الاصطناعي لمحادثة تفاعلية بالصوت والكتابة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
